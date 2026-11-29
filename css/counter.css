@@ -1,39 +1,18 @@
 body {
-  background-color: black;
-  color: white;
+  background-color: var(--bg-0);
+  color: var(--text);
   margin: 0;
   padding: 0;
 }
-.player-name {
-	background-image: url(/asset/stats-title-bg.png);
-	color: white;
-	text-align: center;
-	vertical-align: top;
-}
-.stat-table {
-  width: 140px;
-  font-weight: bold;
-}
 .unit-even {
-  background-image: url(/asset/stats-lt-bg.png);
-  background-repeat:no-repeat;
-  background-size:cover;
+  background-color: var(--bg-2);
+  height: 75px;
 }
 .unit-odd {
-  background-image: url(/asset/stats-dk-bg.png);
-  background-repeat:no-repeat;
-  background-size:cover;
+  background-color: var(--bg-1);
+  height: 75px;
 }
-.unit-name {
-  text-align: center;
-  padding-bottom: 10;
 
-}
-/*
-.unit-stats {
-  padding-left: 25px;
-}
-*/
 .footer-text {
 	text-align: center;
 	font-size: 15px;
@@ -51,7 +30,6 @@ body {
 }
 .panel {
     margin-bottom: 22px;
-
     border-radius: 4px;
     -webkit-box-shadow: 0 1px 1px rgba(0,0,0,.05);
     box-shadow: 0 1px 1px rgba(0,0,0,.05)
@@ -66,9 +44,6 @@ body {
     margin-bottom: -1px;
 }
 
-.p-a {
-    padding: 20px!important
-}
 .squads {
   width: 33.33333333%;
 }

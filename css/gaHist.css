@@ -36,12 +36,12 @@ table {
   width: 75%;
 }
 .battle-loss {
-  background-color: #ffb7b7;
-  color: black;
+  background-color: #3F2525;
+  color: white;
 }
 .battle-win {
-  background-color: green;
-  color: black;
+  background-color: #0C3F35;
+  color: white;
 }
 .list-group-item {
     position: relative;
@@ -88,12 +88,16 @@ table {
     flex-direction: column;
     margin-right: 1.5rem;
 }
+.gac-unit-datacron {
+    display: inline-flex;
+    width: 100px;
+    padding-top: 5px;
+}
 .gac-datacron {
    display: inline-flex;
    flex: 1;
    align-self: flex-end;
    margin-bottom: 0.5rem;
-   padding-top: 20px;
 }
 .gac-unit__bar {
     background: #555;

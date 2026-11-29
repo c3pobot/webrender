@@ -14,7 +14,7 @@ const baseDir = process.env.BASE_DIR || '/app'
 const NAME_SPACE = process.env.NAME_SPACE || 'default'
 
 const app = express()
-MongoCacheShared.connect('mongodb://mongo-data-rs2.datastore.svc.cluster.local?replicaSet=rs2&ssl=false&compressors=snappy&retryReads=true&retryWrites=true')
+MongoCacheShared.connect('mongodb://mongo-data-internal.datastore.svc.cluster.local:27017?replicaSet=rs1&ssl=false&compressors=snappy&retryReads=true&retryWrites=true')
 
 export const testCache = new MongoCacheShared.client({
    db_name: `test_cache_${NAME_SPACE}`
@@ -49,7 +49,8 @@ app.get('/test', async(req, res)=>{
 
     let html = getHtml(data[29].crons, data[30].def, statMap, { userMode: 'light', name: 'Scuba', statsOnly: true })
     */
-    let html = (await testCache.get('webRender', { _id: 'webRender' } )).html?.replace('dark.css', 'light.css')
+    let html = (await testCache.get('webRender', { _id: 'webRender' } )).html
+    html = html?.replace('dark.css', 'normal.css')
     if(html){
       res.status(200).send(html)
     }else{

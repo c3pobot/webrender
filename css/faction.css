@@ -41,6 +41,10 @@ table {
   padding-left: 25px;
 }
 */
+.stat-table {
+  width: 140px;
+  font-weight: bold;
+}
 .footer-text {
 	text-align: center;
 	font-size: 15px;
